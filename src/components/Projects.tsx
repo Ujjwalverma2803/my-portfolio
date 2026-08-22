@@ -3,28 +3,28 @@ import { PinContainer } from "@/components/ui/3d-pin";
 
 export default function Projects() {
   const projects = [
-  {
-    title: "URL Shortener — Microservices",
-    desc: "Production-grade URL shortening service with FastAPI microservices, JWT auth, Redis caching, Base62 slug generation, tiered rate limiting, and real-time click analytics.",
-    link: "https://url-shortener-service-vend.onrender.com/docs",
-    emoji: "🔗",
-    tags: ["FastAPI", "PostgreSQL", "Redis", "Docker", "Render"],
-  },
-  {
-    title: "Distributed Job Queue System",
-    desc: "Production-grade job queue with Bull and Node.js — priority queuing, exponential backoff retry, dead letter queue, tiered rate limiting, and full job lifecycle tracking.",
-    link: "https://job-queue-api-wuz7.onrender.com/health",
-    emoji: "⚙️",
-    tags: ["Node.js", "TypeScript", "Bull", "Redis", "PostgreSQL"],
-  },
-  {
-    title: "Interview Integrity Studio",
-    desc: "AI-based proctoring platform with client-side gaze tracking, audio monitoring, and object detection using TensorFlow.js — zero server-side video processing required.",
-    link: "https://interview-proctoring-flame.vercel.app/",
-    emoji: "👁️",
-    tags: ["Python", "Next.js", "PostgreSQL", "TensorFlow.js"],
-  },
-];
+    {
+      title: "CodeArena — Interview Workspace",
+      desc: "Real-time collaborative coding interview workspace featuring a Monaco code editor, low-latency Socket.IO state synchronization, and automated Gemini AI algorithmic evaluations.",
+      link: "https://codearena-one.vercel.app", // Replace with your live Vercel link if different
+      emoji: "⚡",
+      tags: ["Next.js", "TypeScript", "Node.js", "Socket.IO", "Gemini API"],
+    },
+    {
+      title: "Distributed Job Queue System",
+      desc: "Production-grade distributed job queue with Bull and Node.js — featuring priority queuing, exponential backoff retries, dead-letter queues, and tiered rate limiting.",
+      link: "https://job-queue-api-wuz7.onrender.com",
+      emoji: "⚙️",
+      tags: ["Node.js", "TypeScript", "Bull", "Redis", "PostgreSQL"],
+    },
+    {
+      title: "URL Shortener — Microservices",
+      desc: "Production-grade URL shortening service with FastAPI microservices, Redis caching, Base62 slug generation, tiered rate limiting, and real-time click analytics.",
+      link: "https://url-shortener-service-vend.onrender.com/docs",
+      emoji: "🔗",
+      tags: ["FastAPI", "Python", "PostgreSQL", "Redis", "Docker"],
+    },
+  ];
 
   return (
     <section
