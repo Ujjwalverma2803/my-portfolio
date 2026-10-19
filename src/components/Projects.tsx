@@ -6,7 +6,7 @@ export default function Projects() {
     {
       title: "CodeArena — Interview Workspace",
       desc: "Real-time collaborative coding interview workspace featuring a Monaco code editor, low-latency Socket.IO state synchronization, and automated Gemini AI algorithmic evaluations.",
-      link: "https://codearena-one.vercel.app", // Replace with your live Vercel link if different
+      link: "https://codearena-puce.vercel.app/", // Replace with your live Vercel link if different
       emoji: "⚡",
       tags: ["Next.js", "TypeScript", "Node.js", "Socket.IO", "Gemini API"],
     },
