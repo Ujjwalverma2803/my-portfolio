@@ -62,7 +62,7 @@ export default function About() {
           Open to opportunities
         </p>
         <p className="text-sm text-gray-400 mb-6">
-          Targeting a backend engineering role in late 2026. Let us connect.
+          Open to backend and AI engineering opportunities. Let us connect.
         </p>
         <button
           onClick={handleCopy}
@@ -113,33 +113,33 @@ export default function About() {
 
   const items = [
     {
-      title: "Backend Engineer",
+      title: "Backend & AI Engineer",
       description:
-        "1.5+ years building production-grade Python backend systems from scratch. Specialized in Flask, FastAPI, GraphQL APIs, JWT/RBAC authentication, and microservices architecture at a B2B SaaS startup.",
+        "I have 1.5+ years of experience building production systems with Python, Node.js, Flask, and FastAPI. I design REST APIs and transactional workflows, and take services from implementation through cloud deployment.",
       icon: <IconServer className="h-4 w-4 text-blue-400" />,
     },
     {
-      title: "Database & Caching",
+      title: "AI, LLMs & Document Workflows",
       description:
-        "Designed normalized PostgreSQL schemas, Firestore collections, and Redis caching strategies for high-frequency reads. Optimized query performance through indexing and efficient data modeling.",
-      icon: <IconDatabase className="h-4 w-4 text-green-400" />,
+        "Built Gemini-powered LLM and multimodal OCR pipelines for document processing, adaptive assessments, and deal discovery. I use search grounding, structured prompts, and deterministic output validation to make model results useful in product workflows.",
+      icon: <IconCode className="h-4 w-4 text-violet-400" />,
     },
     {
-      title: "Cloud & DevOps",
+      title: "Cloud & Reliable Workflows",
       description:
-        "Containerized microservices with Docker and deployed on GCP. Set up GitHub Actions CI/CD pipelines for automated deployments. Experienced with Render and Supabase for production hosting.",
+        "Containerized Python services with Docker, Gunicorn, and Uvicorn, then deployed them on Google Cloud Run and Cloud Functions. Built payment flows with signature verification and transactional wallet updates, plus scheduled notification pipelines processing 5,000+ alerts.",
       icon: <IconCloud className="h-4 w-4 text-cyan-400" />,
     },
     {
-      title: "Shipped to Production",
+      title: "Product Engineering Experience",
       description:
-        "Deployed systems serving 1,000+ real users. Built a live URL shortener with microservices on Render and an AI proctoring platform on Vercel — both actively accessible.",
+        "At Xenford, I build backend systems for production products. Previously, I developed multi-tenant scheduling services for 1,000+ users, preventing double-bookings with transactional data operations and delivering 2,000+ notifications.",
       icon: <IconRocket className="h-4 w-4 text-orange-400" />,
     },
     {
       title: "Strong Problem Solver",
       description:
-        "500+ DSA problems solved across LeetCode and GFG. CodeChef 3★ rated. Finalist at Smart India Hackathon 2023. Graduate of IIITDM Kurnool (B.Tech CSE, 2025).",
+        "Solved 500+ DSA problems; CodeChef 3-star and HackerRank 5-star SQL. Finalist at Smart India Hackathon 2023. B.Tech in Computer Science and Engineering from IIITDM Kurnool (2025).",
       icon: <IconCode className="h-4 w-4 text-yellow-400" />,
     },
     {

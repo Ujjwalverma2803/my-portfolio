@@ -4,30 +4,31 @@ import React from "react";
 export default function Experience() {
   const experiences = [
     {
-      role: "Product Engineer — Backend Systems",
+      role: "Product Engineer",
       company: "Xenford Inc, Hyderabad",
-      period: "Jul 2025 — Present",
+      period: "Jul 2025 – Present",
       type: "Full-Time",
       bullets: [
-        "Architected the entire backend from scratch for a B2B SaaS product using Flask, establishing GraphQL API design patterns and modular architecture.",
-        "Built JWT authentication with RBAC, enforcing role-based permissions across GraphQL resolvers for multiple user roles.",
-        "Implemented Redis session management and caching with Firebase FCM for real-time push notifications.",
-        "Designed normalized PostgreSQL schemas and Firestore collections with indexing for efficient query performance.",
-        "Containerized and deployed on GCP using Docker with versioned GraphQL API contracts.",
+        "Built FastAPI and Flask REST microservices on PostgreSQL and Firestore, using connection pooling, indexing, and TTL/SHA-256 caching to reduce redundant reads by 55% and keep p95 latency under 85 ms.",
+        "Implemented three-tier role-based access control and authentication with Firebase Auth, App Check, JWT, bcrypt, and reCAPTCHA v3 across 30+ protected endpoints.",
+        "Developed Razorpay payment workflows with HMAC signature verification, quota enforcement, and PostgreSQL row-locking transactions for wallet and referral attribution.",
+        "Built Gemini-powered LLM and OCR pipelines with Google Search Grounding for document processing, adaptive assessments, and deal discovery, using structured prompts and deterministic output validation.",
+        "Developed timezone-aware Cloud Scheduler and Firebase Cloud Messaging pipelines that process 5,000+ alerts, with escalation workflows, daily digests, and delivery-failure logging.",
+        "Containerized services with Docker, Gunicorn, and Uvicorn; deployed to Google Cloud Run and Cloud Functions with deployment downtime under one minute.",
       ],
-      tags: ["Flask", "GraphQL", "PostgreSQL", "Redis", "JWT", "Docker", "GCP"],
+      tags: ["FastAPI", "Flask", "PostgreSQL", "Firestore", "Gemini", "Razorpay", "GCP", "Docker"],
     },
     {
-      role: "Software Engineer Intern — Backend & Web",
+      role: "Software Engineer Intern",
       company: "Xenford Inc, Remote",
-      period: "Jan 2025 — Jun 2025",
+      period: "Jan 2025 – Jun 2025",
       type: "Internship",
       bullets: [
-        "Built the backend for Timewise — a scheduling platform for dual-role users using FastAPI, PostgreSQL, and Firestore.",
-        "Eliminated double-booking using PostgreSQL transactions and atomic operations with real-time conflict alerts via Socket.IO across 1,000+ active users.",
-        "Modeled personal and service-based appointments with configurable availability windows and conflict resolution.",
+        "Built three Flask microservices on Google Cloud for multi-tenant scheduling, exposing REST APIs for organizations, branches, departments, and providers to support 1,000+ users.",
+        "Implemented a PostgreSQL and Firestore data layer with Firestore transactions and atomic batch writes to prevent double-bookings and enforce slot capacities.",
+        "Developed timezone-aware sweep-line conflict detection and dynamic slot generation with calendar overrides and travel buffers; added Firebase Cloud Messaging notifications delivering 2,000+ alerts.",
       ],
-      tags: ["FastAPI", "PostgreSQL", "Firestore", "Socket.IO"],
+      tags: ["Flask", "REST APIs", "PostgreSQL", "Firestore", "Google Cloud", "Firebase Cloud Messaging"],
     },
   ];
 

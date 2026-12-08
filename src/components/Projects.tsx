@@ -2,7 +2,14 @@
 import { PinContainer } from "@/components/ui/3d-pin";
 
 export default function Projects() {
-  const projects = [
+  const projects: {
+    title: string;
+    desc: string;
+    link: string;
+    source?: string;
+    emoji: string;
+    tags: string[];
+  }[] = [
     {
       title: "CodeArena — Interview Workspace",
       desc: "Real-time collaborative coding interview workspace featuring a Monaco code editor, low-latency Socket.IO state synchronization, and automated Gemini AI algorithmic evaluations.",
@@ -12,10 +19,20 @@ export default function Projects() {
     },
     {
       title: "Distributed Job Queue System",
-      desc: "Production-grade distributed job queue with Bull and Node.js — featuring priority queuing, exponential backoff retries, dead-letter queues, and tiered rate limiting.",
+      desc: "AI-enabled job platform with Bull priority queues, retries, and dead-letter recovery. Its Python LangGraph agent plans, researches, and verifies reports with Gemini, while PostgreSQL checkpoints state and Redis streams live progress.",
       link: "https://job-queue-api-wuz7.onrender.com",
+      source: "https://github.com/Ujjwalverma2803/job-queue-system",
       emoji: "⚙️",
-      tags: ["Node.js", "TypeScript", "Bull", "Redis", "PostgreSQL"],
+      tags: [
+        "Node.js",
+        "Bull + Redis",
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "Gemini",
+        "PostgreSQL",
+        "SSE",
+      ],
     },
     {
       title: "URL Shortener — Microservices",
@@ -56,6 +73,17 @@ export default function Projects() {
                     </span>
                   ))}
                 </div>
+                {project.source && (
+                  <a
+                    href={project.source}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-4 inline-flex text-xs font-semibold text-cyan-300 transition-colors hover:text-cyan-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300"
+                    aria-label={`View ${project.title} source code on GitHub`}
+                  >
+                    View source on GitHub <span aria-hidden="true">↗</span>
+                  </a>
+                )}
               </div>
             </PinContainer>
           </div>

@@ -14,7 +14,7 @@ export default function Hero() {
           transition={{ duration: 0.8 }}
           className="text-sm md:text-base uppercase tracking-widest text-purple-400 font-semibold mb-4"
         >
-          Backend Engineer · Python · AI Systems
+          Backend &amp; AI Engineer &middot; Python &middot; LLM Systems
         </motion.p>
 
         <motion.h1
@@ -34,7 +34,7 @@ export default function Hero() {
           transition={{ duration: 1, delay: 0.5 }}
           className="mt-6 text-lg md:text-2xl text-gray-700 dark:text-gray-300"
         >
-          Hi, I&apos;m Ujjwal Verma — Backend Engineer based in Hyderabad, India
+          Hi, I&apos;m Ujjwal Verma &mdash; Backend &amp; AI Engineer based in Hyderabad, India
         </motion.p>
 
         <motion.p
@@ -43,8 +43,8 @@ export default function Hero() {
           transition={{ duration: 1, delay: 0.8 }}
           className="mt-3 text-base md:text-lg text-gray-500 dark:text-gray-400 max-w-xl mx-auto"
         >
-          Specializing in Flask · FastAPI · GraphQL · Redis · PostgreSQL ·
-          Docker · GCP
+          Specializing in Flask &middot; FastAPI &middot; LLMs &middot; OCR &middot;
+          PostgreSQL &middot; Docker &middot; GCP
         </motion.p>
 
         <motion.div
